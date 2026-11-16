@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi, I'm Saurabh Khode 👋
 
-<!--
-**saurabhkhode-51/saurabhkhode-51** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 **Data Analytics with GenAI** | Finance & Business Analytics | Python • FastAPI | Aspiring GenAI Engineer 🚀
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Com Graduate — Sant Gadge Baba Amravati University
+- 📚 Currently studying **Data Analytics with GenAI** (70% complete) and learning my way toward becoming a **GenAI Engineer**
+- 💼 Strongest areas: **Finance Analytics** and **Business Analytics**
+- 🛠️ Skills: Python, FastAPI, Generative AI, Excel, SQL, Power BI
+- 🌱 Learning path: LLMs, RAG, AI Agents, Deployment
+- 🎯 Goal: Data Analyst / GenAI role in Mumbai, India
+- 📫 Email: saurabhkhodevai543@gmail.com
+- 🔗 LinkedIn: https://www.linkedin.com/in/saurabh-khode-52bbb7401/
