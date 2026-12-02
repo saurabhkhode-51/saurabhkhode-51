@@ -10,6 +10,14 @@
 - 🎯 Mission: make technology a tool in everyone's hands
 - 🤖 Building towards my own robotics company
 
+## 📂 Projects
+
+### 📊 Company Sales Data Cleaning (Excel)
+A messy company sales dataset (414 orders, Jan–Jun 2026) cleaned step by step — 14 duplicates removed, 30 missing values filled, dates in 3 formats unified, 12 text prices converted to numbers — every fix verified by counts. Steps 0–4 of 7 complete; text cleaning, wrong-value checks and sales analysis are next.
+🔗 https://github.com/saurabhkhode-51/company-sales-data-cleaning
+
+Part of my **Data Analytics with GenAI Lab** — Excel → SQL → Power BI → Python/Pandas → Statistics → GenAI for Analytics.
+
 - 🎓 B.Com Graduate — Sant Gadge Baba Amravati University
 - 📚 Currently studying **Data Analytics with GenAI** (70% complete) and learning my way toward becoming a **GenAI Engineer**
 - 💼 Strongest areas: **Finance Analytics** and **Business Analytics**
