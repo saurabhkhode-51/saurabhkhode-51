@@ -7,7 +7,7 @@
 **INDUVYAKAT** is my technology channel where I explore **Data, AI and Robotics** in simple Hindi — making technology easy for everyone.
 
 - 🎬 YouTube: https://www.youtube.com/@INDUVYAKAT
-- 🎓 Learning Hub (Free Notes + Learn Mode): https://muse.ai/s/induvyakat-learning-hub-2-gt72zxhsxoxowa/BCQdF0rtkQu2tBdjbphpc3o9wb8j8fLb0jR1sonJ0ls
+- 🎓 Learning Hub (Free Notes + Learn Mode): https://saurabhkhode-51.github.io/induvyakat-learning-hub/
 - 🎯 Mission: make technology a tool in everyone's hands
 - 🤖 Building towards my own robotics company
 
