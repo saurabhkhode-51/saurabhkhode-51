@@ -1,29 +1,43 @@
 # Hi, I'm Saurabh Khode 👋
 
-📊 **Data Analytics with GenAI** | Finance & Business Analytics | Python • FastAPI | Aspiring GenAI Engineer 🚀
+📊 **Data Analytics with GenAI** | Business & Finance Analytics | Aspiring GenAI Engineer 🚀
+📍 Yavatmal, Maharashtra · Willing to relocate to Mumbai
 
-## 🚀 Founder — INDUVYAKAT
+I turn raw business data into clear decisions — with GenAI. B.Com graduate, currently building job-ready data skills step by step: **Excel complete ✅ → SQL in progress 🔄 → Power BI next**.
 
-**INDUVYAKAT** is my technology channel where I explore **Data, AI and Robotics** in simple Hindi — making technology easy for everyone.
+## ⭐ Featured Project
 
-- 🎬 YouTube: https://www.youtube.com/@INDUVYAKAT
-- 🎓 Learning Hub (Free Notes + Learn Mode): https://saurabhkhode-51.github.io/induvyakat-learning-hub/
-- 🎯 Mission: make technology a tool in everyone's hands
-- 🤖 Building towards my own robotics company
+### 📊 Company Sales Analysis (Excel) — Complete
+End-to-end analysis of 397 company sales orders (Jan–Jun 2026): data cleaning → formulas → pivot analysis → target analysis → dashboard, in one 6-sheet workbook.
 
-## 📂 Projects
+- **Total Revenue ₹5.24 Cr · Total Profit ₹89.5 L · Margin 17.1%**
+- Top product: Laptop Pro 14 · Best region: North · Best month: June
+- Target achievement: **99%** (₹5.6 L behind target — found and explained)
+- Only 2 loss-making orders out of 397
 
-### 📊 Company Sales Data Cleaning (Excel)
-A messy company sales dataset (414 orders, Jan–Jun 2026) cleaned step by step — 14 duplicates removed, 30 missing values filled, dates in 3 formats unified, 12 text prices converted to numbers — every fix verified by counts. Steps 0–4 of 7 complete; text cleaning, wrong-value checks and sales analysis are next.
-🔗 https://github.com/saurabhkhode-51/company-sales-data-cleaning
+🔗 Repo + workbook: https://github.com/saurabhkhode-51/company-sales-data-cleaning
+
+## 🛠️ Skills
+
+- **Excel** — data cleaning, SUMIF/SUMIFS/COUNTIFS, VLOOKUP/INDEX+MATCH/XLOOKUP, PivotTables, PivotCharts, Slicers, dashboards
+- **SQL** — currently learning (SQLite)
+- **Python** — basics, growing toward Pandas
+- **GenAI tools** — AI-assisted analysis and product building
+- **Next:** Power BI
 
 Part of my **Data Analytics with GenAI Lab** — Excel → SQL → Power BI → Python/Pandas → Statistics → GenAI for Analytics.
 
-- 🎓 B.Com Graduate — Sant Gadge Baba Amravati University
-- 📚 Currently studying **Data Analytics with GenAI** (70% complete) and learning my way toward becoming a **GenAI Engineer**
-- 💼 Strongest areas: **Finance Analytics** and **Business Analytics**
-- 🛠️ Skills: Python, FastAPI, Generative AI, Excel, SQL, Power BI
-- 🌱 Learning path: LLMs, RAG, AI Agents, Deployment
-- 🎯 Goal: Data Analyst / GenAI role in Mumbai, India
-- 📫 Email: saurabhkhodevai543@gmail.com
+## 🚀 Founder — INDUVYAKAT
+
+**INDUVYAKAT** is my technology brand where I teach **Data, AI and Robots** in simple Hindi — *Technology for Everyone*.
+
+- 🎬 YouTube: https://www.youtube.com/@INDUVYAKAT
+- 🎓 Learning Hub (free notes + Learn Mode): https://saurabhkhode-51.github.io/induvyakat-learning-hub/
+- 🤖 Long-term mission: my own robotics company
+
+## 📫 Connect
+
+- 🎓 B.Com — Sant Gadge Baba Amravati University (2023–2026)
+- 💼 Goal: Data Analyst / GenAI role in Mumbai, India
+- 📧 Email: saurabhkhodevai543@gmail.com
 - 🔗 LinkedIn: https://www.linkedin.com/in/saurabh-khode-52bbb7401/
