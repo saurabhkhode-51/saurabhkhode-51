@@ -1,9 +1,28 @@
 # Hi, I'm Saurabh Khode 👋
 
 📊 **Data Analytics with GenAI** | Business & Finance Analytics | Aspiring GenAI Engineer 🚀
+
 📍 Yavatmal, Maharashtra · Willing to relocate to Mumbai
 
-I turn raw business data into clear decisions — with GenAI. B.Com graduate, currently building job-ready data skills step by step: **Excel complete ✅ → SQL in progress 🔄 → Power BI next**.
+🚀 **Founder — INDUVYAKAT**
+
+I turn raw business data into clear decisions — with GenAI. B.Com graduate building job-ready data, automation and GenAI skills, and sharing what I learn through INDUVYAKAT.
+
+**Current stage:** Excel ✅ Complete → SQL ✅ Complete → Power BI ✅ Complete → Python/Pandas 🌱 Learning
+
+## 🧭 Current Skills — Honestly
+
+| Skill | Status | What I can do / am learning |
+|---|---|---|
+| **Excel** | ✅ Complete | Data cleaning, SUMIF/SUMIFS/COUNTIFS, VLOOKUP / INDEX+MATCH / XLOOKUP, PivotTables, PivotCharts, dashboards |
+| **SQL** | ✅ Complete | Querying and analysing business data with SQL (SQLite) |
+| **Power BI** | ✅ Complete | Building reports and dashboards for business and sales analysis |
+| **Python / Pandas** | 🌱 Learning | Currently learning Python and Pandas for data analysis — not yet job-ready in Python |
+| **Tally** | 🧾 Basics | Tally basics, plus **3 months of practical experience in a CA office** |
+| **n8n Automation** | ⚙️ Building | Creating n8n automation workflows |
+| **GenAI** | 🤖 Learning & building | Data Analytics with GenAI — AI-assisted analysis and product building |
+
+> "Complete" means I have completed that learning stage and built project work with it. I am still practising and improving — I do not claim to be an expert.
 
 ## ⭐ Featured Project
 
@@ -17,15 +36,15 @@ End-to-end analysis of 397 company sales orders (Jan–Jun 2026): data cleaning 
 
 🔗 Repo + workbook: https://github.com/saurabhkhode-51/company-sales-data-cleaning
 
-## 🛠️ Skills
+## 🛠️ Project Work
 
-- **Excel** — data cleaning, SUMIF/SUMIFS/COUNTIFS, VLOOKUP/INDEX+MATCH/XLOOKUP, PivotTables, PivotCharts, Slicers, dashboards
-- **SQL** — currently learning (SQLite)
-- **Python** — basics, growing toward Pandas
-- **GenAI tools** — AI-assisted analysis and product building
-- **Next:** Power BI
+- **Excel** — company sales data cleaning, analysis and dashboard
+- **SQL** — SQL sales analysis project work
+- **Power BI** — Power BI sales dashboard project work
+- **n8n** — automation workflows
+- **Python / Pandas** — learning in progress
 
-Part of my **Data Analytics with GenAI Lab** — Excel → SQL → Power BI → Python/Pandas → Statistics → GenAI for Analytics.
+Part of my **Data Analytics with GenAI Lab**: Excel → SQL → Power BI → Python/Pandas → Statistics → GenAI.
 
 ## 🚀 Founder — INDUVYAKAT
 
@@ -41,3 +60,8 @@ Part of my **Data Analytics with GenAI Lab** — Excel → SQL → Power BI → 
 - 💼 Goal: Data Analyst / GenAI role in Mumbai, India
 - 📧 Email: saurabhkhodevai543@gmail.com
 - 🔗 LinkedIn: https://www.linkedin.com/in/saurabh-khode-52bbb7401/
+- 🎓 INDUVYAKAT Learning Hub: https://saurabhkhode-51.github.io/induvyakat-learning-hub/
+
+---
+
+*Aspiring GenAI Engineer · Founder, INDUVYAKAT · Technology for Everyone* 🚀
